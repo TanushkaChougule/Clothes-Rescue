@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create an account on Clothes Rescue to donate or find reusable clothing.">
+    <title>Create Account | Clothes Rescue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Clothes<span>Rescue</span></a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="find-clothes.html">Find Clothes</a>
+                <a href="donate.html">Donate Clothes</a>
+                <a href="login.html">Login</a>
+                <a href="register.html" class="nav-btn active">Register</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Registration Section -->
+    <main>
+        <section class="form-section">
+            <div class="container">
+
+                <div class="page-heading">
+                    <p class="eyebrow">Join Our Community</p>
+
+                    <h1>Create Your Account</h1>
+
+                    <p>
+                        Join Clothes Rescue and help make a difference by
+                        sharing usable clothes with people who need them.
+                    </p>
+                </div>
+
+                <div class="form-card">
+
+                    <div class="form-intro">
+                        <h2>Register Now</h2>
+                        <p>Fill in your details to get started.</p>
+                    </div>
+
+                    <form id="registerForm" novalidate>
+
+                        <!-- Full Name -->
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                minlength="2"
+                                maxlength="80"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="fullNameError">
+                            </small>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                maxlength="254"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="emailError">
+                            </small>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="form-group">
+                            <label for="phone">Mobile Number *</label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your 10-digit mobile number"
+                                autocomplete="tel"
+                                inputmode="numeric"
+                                maxlength="10"
+                                pattern="[6-9][0-9]{9}"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="phoneError">
+                            </small>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="form-group">
+                            <label for="location">City or Area *</label>
+
+                            <input
+                                type="text"
+                                id="location"
+                                name="location"
+                                placeholder="Enter your city or area"
+                                autocomplete="address-level2"
+                                maxlength="100"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="locationError">
+                            </small>
+                        </div>
+
+                        <!-- Password -->
+                        <div class="form-group">
+                            <label for="password">Password *</label>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                maxlength="128"
+                                required
+                            >
+
+                            <small class="form-help">
+                                Use at least 8 characters, including a letter and a number.
+                            </small>
+
+                            <small
+                                class="field-error"
+                                id="passwordError">
+                            </small>
+                        </div>
+
+                        <!-- Confirm Password -->
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password *</label>
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Re-enter your password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <small
+                                class="field-error"
+                                id="confirmPasswordError">
+                            </small>
+                        </div>
+
+                        <!-- Terms -->
+                        <div class="form-group checkbox-group">
+
+                            <label
+                                class="checkbox-label"
+                                for="terms">
+
+                                <input
+                                    type="checkbox"
+                                    id="terms"
+                                    name="terms"
+                                    required
+                                >
+
+                                <span>
+                                    I agree to use Clothes Rescue responsibly
+                                    and provide accurate information.
+                                </span>
+
+                            </label>
+
+                            <small
+                                class="field-error"
+                                id="termsError">
+                            </small>
+
+                        </div>
+
+                        <!-- Submit -->
+                        <button
+                            type="submit"
+                            class="form-submit">
+                            Create Account
+                        </button>
+
+                        <!-- Message -->
+                        <div
+                            id="registerMessage"
+                            class="form-message"
+                            role="status"
+                            aria-live="polite"
+                            hidden>
+                        </div>
+
+                        <!-- Login -->
+                        <p class="form-bottom-text">
+                            Already have an account?
+                            <a href="login.html">Login here</a>
+                        </p>
+
+                    </form>
+                </div>
+
+                <p class="registration-note">
+                    Your account information is securely saved through the
+                    Clothes Rescue backend and database.
+                </p>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <p>
+                &copy;
+                <span id="currentYear"></span>
+                Clothes Rescue.
+                Sharing clothes, spreading kindness.
+            </p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="find-clothes.html">Find Clothes</a>
+                <a href="donate.html">Donate</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Registration Form -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const form = document.getElementById("registerForm");
+            const message = document.getElementById("registerMessage");
+            const button = form.querySelector('button[type="submit"]');
+
+            /*
+             * LOCAL BACKEND
+             *
+             * If the website is opened from:
+             * http://localhost:5000
+             *
+             * it uses the same server.
+             *
+             * If the website is opened using VS Code Live Server
+             * such as:
+             * http://127.0.0.1:5500
+             *
+             * it automatically sends the API request to:
+             * http://localhost:5000
+             */
+            const API_BASE_URL =
+                window.location.port === "5000"
+                    ? ""
+                    : "http://localhost:5000";
+
+
+            const fields = [
+                "fullName",
+                "email",
+                "phone",
+                "location",
+                "password",
+                "confirmPassword"
+            ];
+
+
+            /* -----------------------------
+               Show Field Error
+            ----------------------------- */
+
+            function showError(fieldId, text) {
+
+                const errorElement =
+                    document.getElementById(fieldId + "Error");
+
+                if (errorElement) {
+                    errorElement.textContent = text;
+                }
+
+                const field =
+                    document.getElementById(fieldId);
+
+                if (field) {
+                    if (text) {
+                        field.setAttribute("aria-invalid", "true");
+                    } else {
+                        field.removeAttribute("aria-invalid");
+                    }
+                }
+            }
+
+
+            /* -----------------------------
+               Clear Errors
+            ----------------------------- */
+
+            function clearErrors() {
+
+                fields.forEach(function (fieldId) {
+                    showError(fieldId, "");
+                });
+
+                const termsError =
+                    document.getElementById("termsError");
+
+                if (termsError) {
+                    termsError.textContent = "";
+                }
+
+                document
+                    .getElementById("terms")
+                    .removeAttribute("aria-invalid");
+
+                message.textContent = "";
+                message.hidden = true;
+
+                message.classList.remove(
+                    "success",
+                    "error"
+                );
+            }
+
+
+            /* -----------------------------
+               Show Message
+            ----------------------------- */
+
+            function showMessage(text, type) {
+
+                message.textContent = text;
+                message.hidden = false;
+
+                message.classList.remove(
+                    "success",
+                    "error"
+                );
+
+                message.classList.add(type);
+            }
+
+
+            /* -----------------------------
+               Validate Form
+            ----------------------------- */
+
+            function validateForm() {
+
+                clearErrors();
+
+                let valid = true;
+
+                const fullName =
+                    document.getElementById("fullName")
+                        .value
+                        .trim();
+
+                const email =
+                    document.getElementById("email")
+                        .value
+                        .trim();
+
+                const phone =
+                    document.getElementById("phone")
+                        .value
+                        .trim();
+
+                const location =
+                    document.getElementById("location")
+                        .value
+                        .trim();
+
+                const password =
+                    document.getElementById("password")
+                        .value;
+
+                const confirmPassword =
+                    document.getElementById("confirmPassword")
+                        .value;
+
+                const terms =
+                    document.getElementById("terms");
+
+
+                /* Full Name */
+
+                if (fullName.length < 2) {
+
+                    showError(
+                        "fullName",
+                        "Please enter your full name."
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Email */
+
+                const emailPattern =
+                    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (!emailPattern.test(email)) {
+
+                    showError(
+                        "email",
+                        "Please enter a valid email address."
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Phone */
+
+                const phonePattern =
+                    /^[6-9]\d{9}$/;
+
+                if (!phonePattern.test(phone)) {
+
+                    showError(
+                        "phone",
+                        "Enter a valid 10-digit Indian mobile number."
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Location */
+
+                if (!location) {
+
+                    showError(
+                        "location",
+                        "Please enter your city or area."
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Password */
+
+                if (
+                    password.length < 8 ||
+                    !/[A-Za-z]/.test(password) ||
+                    !/[0-9]/.test(password)
+                ) {
+
+                    showError(
+                        "password",
+                        "Use at least 8 characters with at least one letter and one number."
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Confirm Password */
+
+                if (
+                    !confirmPassword ||
+                    confirmPassword !== password
+                ) {
+
+                    showError(
+                        "confirmPassword",
+                        "The passwords do not match."
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Terms */
+
+                if (!terms.checked) {
+
+                    document.getElementById("termsError")
+                        .textContent =
+                        "Please agree before continuing.";
+
+                    terms.setAttribute(
+                        "aria-invalid",
+                        "true"
+                    );
+
+                    valid = false;
+                }
+
+
+                /* Focus first invalid field */
+
+                if (!valid) {
+
+                    const firstInvalid =
+                        form.querySelector(
+                            '[aria-invalid="true"]'
+                        );
+
+                    if (firstInvalid) {
+                        firstInvalid.focus();
+                    }
+                }
+
+                return valid;
+            }
+
+
+            /* -----------------------------
+               Safely Read Server Response
+            ----------------------------- */
+
+            async function readResponse(response) {
+
+                const contentType =
+                    response.headers.get("content-type") || "";
+
+                /*
+                 * If server returns JSON,
+                 * parse it normally.
+                 */
+
+                if (
+                    contentType
+                        .toLowerCase()
+                        .includes("application/json")
+                ) {
+
+                    const text =
+                        await response.text();
+
+                    if (!text.trim()) {
+                        return {};
+                    }
+
+                    try {
+                        return JSON.parse(text);
+                    } catch (error) {
+                        return {
+                            message:
+                                "The server returned invalid JSON."
+                        };
+                    }
+                }
+
+
+                /*
+                 * If server returns plain text
+                 * or an HTML error page.
+                 */
+
+                const text =
+                    await response.text();
+
+                return {
+                    message:
+                        text.trim() ||
+                        `Server returned HTTP ${response.status}.`
+                };
+            }
+
+
+            /* -----------------------------
+               Submit Registration
+            ----------------------------- */
+
+            form.addEventListener(
+                "submit",
+                async function (event) {
+
+                    event.preventDefault();
+
+
+                    /* Validate */
+
+                    if (!validateForm()) {
+                        return;
+                    }
+
+
+                    /* Disable button */
+
+                    button.disabled = true;
+                    button.textContent =
+                        "Creating Account...";
+
+                    message.hidden = true;
+
+                    message.classList.remove(
+                        "success",
+                        "error"
+                    );
+
+
+                    /* Form Data */
+
+                    const payload = {
+
+                        fullName:
+                            document.getElementById("fullName")
+                                .value
+                                .trim(),
+
+                        email:
+                            document.getElementById("email")
+                                .value
+                                .trim()
+                                .toLowerCase(),
+
+                        phone:
+                            document.getElementById("phone")
+                                .value
+                                .trim(),
+
+                        location:
+                            document.getElementById("location")
+                                .value
+                                .trim(),
+
+                        password:
+                            document.getElementById("password")
+                                .value
+                    };
+
+
+                    try {
+
+                        /*
+                         * Send request to local backend.
+                         *
+                         * When using:
+                         * http://localhost:5000
+                         *
+                         * the final URL becomes:
+                         * /api/auth/register
+                         *
+                         * When using Live Server:
+                         * http://127.0.0.1:5500
+                         *
+                         * the final URL becomes:
+                         * http://localhost:5000/api/auth/register
+                         */
+
+                        const apiUrl =
+                            API_BASE_URL +
+                            "/api/auth/register";
+
+
+                        const response =
+                            await fetch(
+                                apiUrl,
+                                {
+                                    method: "POST",
+
+                                    headers: {
+                                        "Content-Type":
+                                            "application/json",
+                                        "Accept":
+                                            "application/json"
+                                    },
+
+                                    body:
+                                        JSON.stringify(payload)
+                                }
+                            );
+
+
+                        /*
+                         * IMPORTANT:
+                         * Do not call response.json()
+                         * directly.
+                         *
+                         * This prevents:
+                         * "Unexpected end of JSON input"
+                         */
+
+                        const result =
+                            await readResponse(response);
+
+
+                        /* Server returned an error */
+
+                        if (!response.ok) {
+
+                            throw new Error(
+                                result.message ||
+                                `Registration failed. Server returned HTTP ${response.status}.`
+                            );
+                        }
+
+
+                        /*
+                         * Check that the backend actually
+                         * returned a token.
+                         */
+
+                        if (!result.token) {
+
+                            throw new Error(
+                                result.message ||
+                                "Account may have been created, but the server did not return a login token."
+                            );
+                        }
+
+
+                        /* Save login information */
+
+                        sessionStorage.setItem(
+                            "clothesRescueToken",
+                            result.token
+                        );
+
+
+                        if (result.user) {
+
+                            sessionStorage.setItem(
+                                "clothesRescueUser",
+                                JSON.stringify(result.user)
+                            );
+                        }
+
+
+                        /*
+                         * Clear old localStorage login data.
+                         */
+
+                        localStorage.removeItem(
+                            "clothesRescueToken"
+                        );
+
+                        localStorage.removeItem(
+                            "clothesRescueUser"
+                        );
+
+
+                        /* Success */
+
+                        showMessage(
+                            "Account created successfully! Opening My Activity...",
+                            "success"
+                        );
+
+
+                        /*
+                         * Give the user a moment
+                         * to see the success message.
+                         */
+
+                        setTimeout(
+                            function () {
+
+                                window.location.href =
+                                    "my-activity.html";
+
+                            },
+                            800
+                        );
+
+                    } catch (error) {
+
+                        console.error(
+                            "Registration error:",
+                            error
+                        );
+
+
+                        /*
+                         * Network error
+                         */
+
+                        if (
+                            error instanceof TypeError &&
+                            error.message
+                                .toLowerCase()
+                                .includes("fetch")
+                        ) {
+
+                            showMessage(
+                                "Cannot connect to the backend. Make sure your Node.js server is running on http://localhost:5000.",
+                                "error"
+                            );
+
+                        } else {
+
+                            showMessage(
+                                error.message ||
+                                "Registration failed. Please try again.",
+                                "error"
+                            );
+                        }
+
+                    } finally {
+
+                        button.disabled = false;
+                        button.textContent =
+                            "Create Account";
+                    }
+                }
+            );
+
+
+            /* -----------------------------
+               Clear Field Errors While Typing
+            ----------------------------- */
+
+            fields.forEach(function (fieldId) {
+
+                const field =
+                    document.getElementById(fieldId);
+
+
+                field.addEventListener(
+                    "input",
+                    function () {
+
+                        showError(
+                            fieldId,
+                            ""
+                        );
+                    }
+                );
+
+
+                field.addEventListener(
+                    "change",
+                    function () {
+
+                        showError(
+                            fieldId,
+                            ""
+                        );
+                    }
+                );
+            });
+
+
+            /* -----------------------------
+               Terms Checkbox
+            ----------------------------- */
+
+            document
+                .getElementById("terms")
+                .addEventListener(
+                    "change",
+                    function () {
+
+                        document
+                            .getElementById("termsError")
+                            .textContent = "";
+
+                        this.removeAttribute(
+                            "aria-invalid"
+                        );
+                    }
+                );
+
+        });
+    </script>
+
+</body>
+</html>
